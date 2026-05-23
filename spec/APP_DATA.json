@@ -1,0 +1,99 @@
+{
+  "appName": "DoDoNow",
+  "date": "2025-11-17",
+  "seedLogin": {
+    "email": "olivia@example.com",
+    "password": "dodonow123"
+  },
+  "onboardingSlides": [
+    { "id": "intro-need", "image": "onboarding-intro-1.jpg" },
+    { "id": "intro-duration", "image": "onboarding-intro-2.jpg" },
+    { "id": "intro-summary", "image": "onboarding-intro-3.jpg" }
+  ],
+  "members": {
+    "olivia": { "name": "Olivia\nVivas", "short": "Olivia", "avatar": "olivia-avatar.jpeg", "defaultStatus": "wantFish" },
+    "eric": { "name": "Eric\nChen", "short": "Eric", "avatar": "eric-avatar.jpeg", "defaultStatus": "busy" },
+    "barry": { "name": "Barry", "short": "Barry", "avatar": "barry-avatar.jpeg", "defaultStatus": "busy" },
+    "dexter": { "name": "Dexter", "short": "Dexter", "avatar": "dexter-avatar.jpeg", "defaultStatus": "sharp" },
+    "lorelai": { "name": "Lorelai", "short": "Lorelai", "avatar": "lorelai-avatar.jpeg", "defaultStatus": "relaxed" }
+  },
+  "statuses": [
+    { "id": "fullEnergy", "title": "活力满满", "battery": 100, "explanation": "满电高能", "summary": "性能全开，无所不能，满血复活" },
+    { "id": "fighting", "title": "斗志昂扬", "battery": 95, "explanation": "满电高能", "summary": "鸡血已满，高功率输出预备" },
+    { "id": "sharp", "title": "游刃有余", "battery": 85, "explanation": "满电高能", "summary": "高效低损耗，一切尽在掌控" },
+    { "id": "calm", "title": "平静", "battery": 70, "explanation": "稳定续航", "summary": "最佳内核状态，不卷也不摆的黄金电量" },
+    { "id": "relaxed", "title": "悠闲", "battery": 65, "explanation": "稳定续航", "summary": "舒适度极高，电量充沛且无压迫感" },
+    { "id": "busy", "title": "有点忙", "battery": 55, "explanation": "稳定续航", "summary": "正常工作负载中，电量稳定消耗" },
+    { "id": "wantFish", "title": "想摸鱼", "battery": 45, "explanation": "节能低耗", "summary": "跌破半数电量，注意力涣散，发出节能信号" },
+    { "id": "fishing", "title": "摸鱼中", "battery": 40, "explanation": "节能低耗", "summary": "开启主动省电模式，锁频运行，拒绝内卷" },
+    { "id": "bored", "title": "无聊", "battery": 35, "explanation": "节能低耗", "summary": "纯待机状态，缺乏目标将导致无谓虚耗" },
+    { "id": "resting", "title": "小憩ing", "battery": 25, "explanation": "充电保护", "summary": "触发低电量保护，正在接入电源" },
+    { "id": "anxious", "title": "焦虑", "battery": 15, "explanation": "严重发热", "summary": "CPU超频导致异常放电，电量急速内耗" },
+    { "id": "drained", "title": "缺乏精力", "battery": 10, "explanation": "低电告警", "summary": "系统提示：随时可能因电量不足自动关机" },
+    { "id": "dried", "title": "被榨干", "battery": 5, "explanation": "临界状态", "summary": "仅剩最后一口气，极度渴望收工" },
+    { "id": "exhausted", "title": "死感很重", "battery": 1, "explanation": "核心停摆", "summary": "硬件尚在，核心意识已断开连接" }
+  ],
+  "categories": {
+    "chores": { "title": "家务", "members": ["olivia", "eric"] },
+    "work": { "title": "工作", "members": ["olivia", "barry", "dexter", "lorelai"] },
+    "fitness": { "title": "健身", "members": ["olivia", "eric"] }
+  },
+  "tasks": {
+    "chores": {
+      "olivia": [
+        { "id": "cook", "title": "做饭", "minutes": 90, "hasComment": true, "hasPay": true, "subtasks": ["备菜", "煮饭"], "note": "做最后一个菜的时候给妈打电话" },
+        { "id": "trash", "title": "倒垃圾", "minutes": 10 },
+        { "id": "gift-husband", "title": "给老公买礼物", "minutes": 30, "hasView": true }
+      ],
+      "eric": [
+        { "id": "groceries", "title": "买菜", "minutes": 30, "checked": true, "subtasks": ["备菜（别忘了料酒料块）", "煮饭", "鱼香肉丝", "番茄炒蛋"] },
+        { "id": "pickup", "title": "取快递", "minutes": 10, "hasGift": true },
+        { "id": "dishes", "title": "洗碗", "minutes": 10 }
+      ]
+    },
+    "work": {
+      "olivia": [
+        { "id": "work-olivia-standup", "title": "晨会汇报", "minutes": 30 },
+        { "id": "work-olivia-dept-meeting", "title": "部门内部会议", "minutes": 60 },
+        { "id": "work-olivia-lunch-lead", "title": "中午和组长吃饭", "minutes": 60 },
+        { "id": "work-olivia-contract", "title": "和甲方代表敲定合同新增项目", "minutes": 90 }
+      ],
+      "barry": [
+        { "id": "work-barry-quarter", "title": "部署公司下季度任务", "minutes": 60 },
+        { "id": "work-barry-leaders", "title": "接待集团领导", "minutes": 60 },
+        { "id": "work-barry-meeting", "title": "参加例会", "minutes": 30 },
+        { "id": "work-barry-shareholder", "title": "参加股东大会决议", "minutes": 90 }
+      ],
+      "dexter": [
+        { "id": "work-dexter-robin-design", "title": "和Robin确认终极设计稿", "minutes": 60 },
+        { "id": "work-dexter-promo-notice", "title": "下发新推广的业务通告", "minutes": 45 },
+        { "id": "work-dexter-model-video", "title": "完成夏季模特宣传视频剪辑", "minutes": 90 }
+      ],
+      "lorelai": [
+        { "id": "work-lorelai-client-brief", "title": "整理甲方反馈更新方案", "minutes": 60 },
+        { "id": "work-lorelai-launch-copy", "title": "确认新品上线文案排期", "minutes": 45 },
+        { "id": "work-lorelai-photo-review", "title": "筛选春季拍摄成片素材", "minutes": 70 }
+      ]
+    },
+    "fitness": {
+      "olivia": [
+        { "id": "fitness-warmup", "title": "热身", "minutes": 10 },
+        { "id": "fitness-pullup", "title": "引体向上X4组", "minutes": 20 },
+        { "id": "fitness-lat-pulldown", "title": "高位下拉X4组（25、35、40、45kg）", "minutes": 40 },
+        { "id": "fitness-row", "title": "俯身划船X4组（20、25、35、40kg）", "minutes": 40 }
+      ],
+      "eric": []
+    }
+  },
+  "cardBacks": {
+    "work:olivia": { "image": "olivia-reveal.png", "signature": "平日里我是个很爱干净的人，基本上每天都会颜面扫地" },
+    "work:barry": { "image": "work-barry-reveal.png", "signature": "世上无难事，只要肯放弃" },
+    "work:dexter": { "image": "dexter-reveal.png", "signature": "慢工出细活，欲速则一坨" },
+    "work:lorelai": { "image": "lorelai-reveal.png", "signature": "好了好了，这下好了" },
+    "chores:olivia": { "image": "olivia-reveal.png", "signature": "轻舟已撞大冰山，船到桥头自然沉" },
+    "chores:eric": { "image": "chores-eric-quote.png", "signature": "错不起，我对了" },
+    "fitness:olivia": { "image": "olivia-reveal.png", "signature": "今天也要把清单漂亮收尾。" },
+    "fitness:eric": { "image": "chores-eric-quote.png", "signature": "帮忙可以，别催太急。" }
+  }
+}
+

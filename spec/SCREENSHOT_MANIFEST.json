@@ -1,0 +1,23 @@
+{
+  "screenshots": [
+    { "file": "01_intro_slide_1.png", "purpose": "First intro image, counter, next button" },
+    { "file": "02_intro_slide_2.png", "purpose": "Second intro image" },
+    { "file": "03_intro_slide_3.png", "purpose": "Third intro image full containment" },
+    { "file": "04_login_overlay.png", "purpose": "Login/register overlay visual" },
+    { "file": "05_chores_home.png", "purpose": "Default chores board" },
+    { "file": "06_status_menu.png", "purpose": "Avatar battery status selector" },
+    { "file": "07_status_help.png", "purpose": "Battery explanation panel" },
+    { "file": "08_time_mode_menu.png", "purpose": "Duration/schedule switch menu" },
+    { "file": "09_task_context_menu.png", "purpose": "Task contextual actions" },
+    { "file": "10_task_editor.png", "purpose": "Task editor sheet" },
+    { "file": "11_done_list.png", "purpose": "Done List modal" },
+    { "file": "12_settings_drawer.png", "purpose": "Settings side drawer" },
+    { "file": "13_share_modal.png", "purpose": "Share modal" },
+    { "file": "14_work_tiled_top.png", "purpose": "Work category waterfall top" },
+    { "file": "15_work_tiled_bottom.png", "purpose": "Work category waterfall lower members" },
+    { "file": "16_work_paged.png", "purpose": "Work category horizontal layout" },
+    { "file": "17_fitness_page.png", "purpose": "Fitness category" },
+    { "file": "18_desktop_centered_app.png", "purpose": "Desktop centered phone shell" }
+  ]
+}
+

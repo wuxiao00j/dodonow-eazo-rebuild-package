@@ -1,0 +1,25 @@
+Build a complete mobile-first web app called DoDoNow. Recreate the supplied screenshots as closely as possible. Use the files in this package as the only source of truth.
+
+Read:
+- spec/APP_SPEC.md
+- spec/VISUAL_STYLE.md
+- spec/INTERACTIONS.md
+- spec/APP_DATA.json
+- spec/ACCEPTANCE_CHECKLIST.md
+
+Use:
+- assets/*
+- screenshots/*
+
+Critical requirements:
+1. First visit shows onboarding-intro-1.jpg, onboarding-intro-2.jpg, onboarding-intro-3.jpg in order.
+2. Clicking the intro image advances to the next slide.
+3. After the third intro slide, start the guided demo directly.
+4. Guided demo highlights one target, waits for the user action and visible effect, then auto-advances after about 1.5 seconds.
+5. No Demo launcher and no guided-tour Next button.
+6. All visible names/branding must say DoDoNow.
+7. Do not show 807652164@qq.com.
+8. Use m instead of min for durations.
+9. Mobile layout must not have a giant orange blank area and must not overlap Done List / bottom nav with task totals.
+10. Battery bars must be vertically centered.
+

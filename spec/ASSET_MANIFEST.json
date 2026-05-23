@@ -1,0 +1,21 @@
+{
+  "assets": [
+    { "file": "winlist-logo-light.png", "usage": "Header/auth logo on light theme" },
+    { "file": "winlist-logo-dark.png", "usage": "Logo variant for dark theme" },
+    { "file": "onboarding-intro-1.jpg", "usage": "Intro slide 1" },
+    { "file": "onboarding-intro-2.jpg", "usage": "Intro slide 2" },
+    { "file": "onboarding-intro-3.jpg", "usage": "Intro slide 3" },
+    { "file": "olivia-avatar.jpeg", "usage": "Olivia avatar and default current user avatar" },
+    { "file": "eric-avatar.jpeg", "usage": "Eric avatar" },
+    { "file": "barry-avatar.jpeg", "usage": "Barry avatar" },
+    { "file": "dexter-avatar.jpeg", "usage": "Dexter avatar" },
+    { "file": "lorelai-avatar.jpeg", "usage": "Lorelai avatar" },
+    { "file": "olivia-reveal.png", "usage": "Olivia card back image" },
+    { "file": "work-barry-reveal.png", "usage": "Barry card back image" },
+    { "file": "dexter-reveal.png", "usage": "Dexter card back image" },
+    { "file": "lorelai-reveal.png", "usage": "Lorelai card back image" },
+    { "file": "chores-eric-quote.png", "usage": "Eric card back / quote image" },
+    { "file": "reference-winlist-after-relaunch.png", "usage": "Original reference screenshot from earlier prototype" }
+  ]
+}
+
